@@ -25,17 +25,19 @@ Initially inspired by Bayer Leverkusen's Invincibles season (23/24), this genera
 4. **Install the required packages:**
    ```bash
     pip install -r requirements.txt
+   ```
 
 ## Usage
 
 Run the Streamlit application locally:
-```bash
-streamlit run main.py
+   ```bash
+   streamlit run main.py
+```
 
 The app will open automatically in your default web browser. Use the sidebar to navigate through the available competitions, teams, and players!
 
 ## Credits
 
-Data provided by StatsBomb.
+- Data provided by StatsBomb.
 
-Visualizations built with mplsoccer.
+- Visualizations built with mplsoccer.
