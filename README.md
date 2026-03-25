@@ -18,16 +18,18 @@ Initially inspired by Bayer Leverkusen's Invincibles season (23/24), this genera
    cd statsbomb-pass-dashboard
 
 2. **Create a virtual environment (optional but recommended):**
+   ```bash
     python -m venv venv
     source venv/bin/activate  # On Windows use: venv\Scripts\activate
 
-3. **Install the required packages:**
+4. **Install the required packages:**
+   ```bash
     pip install -r requirements.txt
 
 ## Usage
 
 Run the Streamlit application locally:
-
+```bash
 streamlit run main.py
 
 The app will open automatically in your default web browser. Use the sidebar to navigate through the available competitions, teams, and players!
